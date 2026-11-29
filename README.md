@@ -2919,7 +2919,7 @@
 **FedTabDiff: Federated Learning of Diffusion Probabilistic Models for Synthetic Mixed-Type Tabular Data Generation** \
 *Timur Sattarov, Marco Schreyer, Damian Borth* \
 \[11th Jan., 2024] \[arXiv, 2024] \
-\[[Paper](https://arxiv.org/abs/2401.06263)] \[[GitHub](https://github.com/sattarov/FedTabDiff) ⭐ 23 | 🐛 1 | 🌐 Python | 📅 2024-11-10]
+\[[Paper](https://arxiv.org/abs/2401.06263)] \[[GitHub](https://github.com/sattarov/FedTabDiff) ⭐ 22 | 🐛 1 | 🌐 Python | 📅 2024-11-10]
 
 **VALD-MD: Visual Attribution via Latent Diffusion for Medical Diagnostics** \
 *Ammar A. Siddiqui, Santosh Tirunagari, Tehseen Zia, David Windridge* \
@@ -2995,4 +2995,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
