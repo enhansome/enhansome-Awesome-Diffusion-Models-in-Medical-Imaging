@@ -2452,7 +2452,7 @@
                 "open_issues": 128,
                 "owner": "Project-MONAI",
                 "repo": "tutorials",
-                "stars": 2596,
+                "stars": 2597,
                 "topics": [
                   "jupyter-notebook",
                   "monai",
@@ -5041,7 +5041,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-29T21:44:48.306Z",
+    "last_updated": "2026-12-01T04:40:51.297Z",
     "original_repository_info": {
       "archived": false,
       "description": "Diffusion Models in Medical Imaging (Published in Medical Image Analysis Journal)",
