@@ -579,7 +579,7 @@
 **vesselFM: A Foundation Model for Universal 3D Blood Vessel Segmentation** \
 *Bastian Wittmann, Yannick Wattenberg, Tamaz Amiranashvili, Suprosanna Shit, Bjoern Menze* \
 \[26th Nov., 2024] \[CVPR, 2025] \
-\[[Paper](http://arxiv.org/abs/2411.17386v2)] \[[Github](https://github.com/bwittmann/vesselFM) ⭐ 183 | 🐛 15 | 🌐 Python | 📅 2026-09-04]
+\[[Paper](http://arxiv.org/abs/2411.17386v2)] \[[Github](https://github.com/bwittmann/vesselFM) ⭐ 184 | 🐛 15 | 🌐 Python | 📅 2026-09-04]
 
 **ScribbleVS: Scribble-Supervised Medical Image Segmentation via Dynamic Competitive Pseudo Label Selection** \
 *Tao Wang, Xinlin Zhang, Yuanbin Chen, Yuanbo Zhou, Longxuan Zhao, Tao Tan, Tong Tong* \
@@ -1048,7 +1048,7 @@
 **Zero-shot Medical Image Translation via Frequency-Guided Diffusion Models** \
 *Yunxiang Li, Hua-Chieh Shao, Xiao Liang, Liyuan Chen, Ruiqi Li, Steve Jiang, Jing Wang, You Zhang* \
 \[5th Apr., 2023] \[arXiv, 2023] \
-\[[Paper](https://arxiv.org/abs/2304.02742)] \[[Github](https://github.com/Kent0n-Li/FGDM) ⭐ 81 | 🐛 3 | 🌐 Python | 📅 2023-11-19]
+\[[Paper](https://arxiv.org/abs/2304.02742)] \[[Github](https://github.com/Kent0n-Li/FGDM) ⭐ 82 | 🐛 3 | 🌐 Python | 📅 2023-11-19]
 
 **Class-Guided Image-to-Image Diffusion: Cell Painting from Brightfield Images with Class Labels** \
 *Jan Oscar Cross-Zamirski, Praveen Anand, Guy Williams, Elizabeth Mouchet, Yinhai Wang, Carola-Bibiane Schönlieb* \
@@ -2995,4 +2995,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
